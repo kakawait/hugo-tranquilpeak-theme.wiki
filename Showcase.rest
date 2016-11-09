@@ -1,0 +1,10 @@
+Welcome to Hugo tranquilpeak showcase
+=====================================
+
+.. figure:: http://i.imgur.com/mhqPOkem.png
+   :scale: 100%
+   :alt: map to buried treasure
+   :target: https://alain.deleglise.net/
+
+   `Alain Deleglise <https://alain.deleglise.net/>`_
+
