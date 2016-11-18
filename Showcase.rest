@@ -1,10 +1,18 @@
 Welcome to Hugo tranquilpeak showcase
 =====================================
 
-.. figure:: http://i.imgur.com/mhqPOkem.png
+.. figure:: http://i.imgur.com/OMs2W3Km.png
    :scale: 100%
-   :alt: map to buried treasure
+   :alt: Alain deleglise's blog
    :target: https://alain.deleglise.net/
+   :align: left
 
    `Alain Deleglise <https://alain.deleglise.net/>`_
 
+.. figure:: http://i.imgur.com/BNkgkjNm.png
+   :scale: 100%
+   :alt: DesktopLuxury's blog
+   :target: https://www.desktopluxury.com/
+   :align: left 
+ 
+   `DesktopLuxury <https://www.desktopluxury.com/>`_
