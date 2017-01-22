@@ -9,10 +9,10 @@ Welcome to Hugo tranquilpeak showcase
 
    `Alain Deleglise <https://alain.deleglise.net/>`_
 
-/*.. figure:: http://i.imgur.com/BNkgkjNm.png
+.. .. figure:: http://i.imgur.com/BNkgkjNm.png
    :scale: 100%
    :alt: DesktopLuxury's blog
    :target: https://www.desktopluxury.com/
    :align: left 
  
-   `DesktopLuxury <https://www.desktopluxury.com/>`_*/
+   `DesktopLuxury <https://www.desktopluxury.com/>`
