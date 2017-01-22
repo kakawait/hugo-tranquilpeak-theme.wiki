@@ -16,3 +16,11 @@ Welcome to Hugo tranquilpeak showcase
    :align: left 
  
    `DesktopLuxury <https://www.desktopluxury.com/>`
+
+.. figure:: http://i.imgur.com/WHpb9ZKm.png
+   :scale: 100%
+   :alt: Pankaj Kumar's blog
+   :target: https://pnarula.com/
+   :align: left
+
+   `Pankaj Kumar <https://pnarula.com/>`_
