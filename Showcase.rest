@@ -32,3 +32,11 @@ Welcome to Hugo tranquilpeak showcase
    :align: left
 
    `Eric Bouchut <http://ericbouchut.com/>`_
+
+.. figure:: http://i.imgur.com/zHm1BVXm.png
+   :scale: 100%
+   :alt: Paul Wolke's blog
+   :target: http://www.paulwolke.com/
+   :align: left
+
+   `Paul Wolke <http://www.paulwolke.com/>`_
