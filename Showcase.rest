@@ -1,13 +1,15 @@
 Welcome to Hugo tranquilpeak showcase
 =====================================
 
-.. figure:: http://i.imgur.com/QHjWX0Wm.png
-   :scale: 100%
-   :alt: Alain deleglise's blog
-   :target: https://alain.deleglise.net/
-   :align: left
+.. 404 ERROR 
 
-   `Alain Deleglise <https://alain.deleglise.net/>`_
+    .. figure:: http://i.imgur.com/QHjWX0Wm.png
+       :scale: 100%
+       :alt: Alain deleglise's blog
+       :target: https://alain.deleglise.net/
+       :align: left
+
+       `Alain Deleglise <https://alain.deleglise.net/>`_
 
 .. .. figure:: http://i.imgur.com/BNkgkjNm.png
    :scale: 100%
@@ -40,3 +42,11 @@ Welcome to Hugo tranquilpeak showcase
    :align: left
 
    `Paul Wolke <http://www.paulwolke.com/>`_
+
+.. figure:: https://i.imgur.com/vd9mzUbm.png
+   :scale: 100%
+   :alt: Fan Vinga's blog
+   :target: https://vinga.ml/
+   :align: left
+
+   `Fan Vinga <https://vinga.ml/>`_
