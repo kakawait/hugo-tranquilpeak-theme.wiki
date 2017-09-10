@@ -58,3 +58,11 @@ Welcome to Hugo tranquilpeak showcase
    :align: left
 
    `Robin Hu <http://robinforest.net/>`_
+
+.. figure:: https://i.imgur.com/7zN7WMMm.png
+   :scale: 100%
+   :alt: Zentechnista's blog
+   :target: https://zentechnista.github.io/
+   :align: left
+
+   `Zentechnista <https://zentechnista.github.io/>`_
