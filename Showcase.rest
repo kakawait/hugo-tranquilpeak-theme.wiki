@@ -50,3 +50,11 @@ Welcome to Hugo tranquilpeak showcase
    :align: left
 
    `Fan Vinga <https://vinga.ml/>`_
+
+.. figure:: https://i.imgur.com/7SujaMam.png
+   :scale: 100%
+   :alt: Robin Hu's blog
+   :target: http://robinforest.net/
+   :align: left
+
+   `Robin Hu <http://robinforest.net/>`_
